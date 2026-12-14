@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173b32" />
+  <meta name="description"
+    content="مقهى سَنا في صنعاء — قهوة يمنية أصيلة، قهوة مختصة، وحلويات عربية وغربية تُحضّر بمحبة." />
+  <title>مقهى سَنا — نكهة صنعاء في كل فنجان</title>
+  <!-- تحميل Tailwind عبر CDN لتنسيق المكونات وتجاوبها -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- تحميل خطوط عربية واضحة للعناوين والنصوص -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-[#faf8f2] text-[#20352d] antialiased">
+  <!-- شريط علوي ثابت لعرض خبر المقهى -->
+  <div class="top-note">من قلب صنعاء، نحمّص حكايةً في كل فنجان <span aria-hidden="true">✦</span> يوميًا من ٨ صباحًا حتى
+    ١١ مساءً</div>
+
+  <!-- رأس الصفحة وروابط التنقل -->
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" aria-label="سَنا، إلى الرئيسية">
+        <span class="brand-mark" aria-hidden="true"><span>س</span></span>
+        <span class="brand-copy"><strong>سَنا</strong><small>مقهى وحكاية</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح قائمة التنقل" aria-expanded="false"
+        aria-controls="mainNav"><span></span><span></span></button>
+      <div class="nav-links" id="mainNav">
+        <a href="#home">الرئيسية</a><a href="#menu">قائمتنا</a><a href="#story">حكايتنا</a><a href="#reviews">آراء
+          الزوار</a><a href="#contact">تواصل معنا</a>
+      </div>
+      <a class="nav-cta" href="#menu">اكتشف النكهات <span aria-hidden="true">↙</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- الواجهة الرئيسية: تعريف بالمقهى وصورة القهوة اليمنية -->
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> قهوة من أرض البنّ</p>
+        <h1>لصنعاء <em>نكهةٌ</em><br />تُشبهها.</h1>
+        <p class="hero-description">في سَنا، نلتقي على فنجان قهوة يمنية أصيلة، وحلوى تُحضّر على مهل. مكان دافئ يجمع
+          حكايات المدينة وطعمها.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">تصفّح قائمتنا <span
+              aria-hidden="true">←</span></a><a class="text-link" href="#story">اكتشف حكاية سَنا <span
+              aria-hidden="true">↙</span></a></div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>ع</span><span>م</span><span>ل</span></div>
+          <p><strong>أهل صنعاء يعرفوننا</strong><small>قهوة تجمعنا كل يوم</small></p><span class="proof-star"
+            aria-hidden="true">★★★★★</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame"><img src="assets/img/Screenshot_20261214-213611.Manus (1).png"
+            alt="دلة قهوة عربية وفناجين تمر على طاولة خشبية" fetchpriority="high" /></div>
+        <div class="hero-seal" aria-label="تحميص يومي"><span>تحميص</span><strong>يومي</strong><small>من أرض
+            البنّ</small></div>
+        <span class="hero-spark" aria-hidden="true">✳</span>
+      </div>
+      <a class="scroll-cue" href="#menu"><span></span> اكتشف سَنا</a>
+    </section>
+
+    <!-- شريط موجز بأهم مميزات المقهى -->
+    <section class="qualities section-wrap" aria-label="ما يميزنا">
+      <div><span>01</span>
+        <p>بنّ يمنيّ مختار</p>
+      </div>
+      <div><span>02</span>
+        <p>حلى يُصنع بحب</p>
+      </div>
+      <div><span>03</span>
+        <p>ضيافة من القلب</p>
+      </div>
+      <div><span>04</span>
+        <p>من صنعاء، لكم</p>
+      </div>
+    </section>
+
+    <!-- قائمة الأصناف وبطاقات قابلة للتصفية -->
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> اختيرت بمحبة</p>
+          <h2>على مهلٍ، <em>تُحضّر.</em></h2>
+        </div>
+        <p>من رائحة البنّ اليمني إلى آخر لقمة حلوى — اختياراتنا تجمع مذاق الأرض بلمسة اليوم.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="filter-tabs" role="group" aria-label="تصفية قائمة الطعام"><button class="filter-tab active"
+            data-filter="all" aria-pressed="true">كل النكهات</button><button class="filter-tab" data-filter="coffee"
+            aria-pressed="false">قهوة</button><button class="filter-tab" data-filter="sweet"
+            aria-pressed="false">حلويات</button></div><a class="text-link menu-more" href="#contact">اسأل عن قائمة اليوم
+          <span aria-hidden="true">←</span></a>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-image"><img src="assets/img/Screenshot_20261214-213646.Manus (1).png" alt="قهوة عربية تقدم بجانب التمر"
+              loading="lazy" /><span class="menu-tag">من أرضنا</span></div>
+          <div class="menu-card-copy">
+            <div>
+              <h3>قهوة يمنية بالقشر</h3>
+              <p>قشر البنّ مع الزنجبيل والقرفة</p>
+            </div><strong>١٬٢٠٠ <small>ر.ي</small></strong>
+          </div>
+        </article>
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-image image-alt"><img src="assets/img/Screenshot_20261214-213611.Manus (1).png"
+              alt="فنجان قهوة عربية داكنة على طاولة خشبية" loading="lazy" /><span class="menu-tag">ضيافة سَنا</span>
+          </div>
+          <div class="menu-card-copy">
+            <div>
+              <h3>قهوة عربية بالهيل</h3>
+              <p>تحميص فاتح وهيل أخضر طازج</p>
+            </div><strong>١٬٥٠٠ <small>ر.ي</small></strong>
+          </div>
+        </article>
+        <article class="menu-card" data-category="sweet">
+          <div class="menu-card-image image-alt2"><img src="assets/img/Screenshot_20261214-213639.Manus (1).png"
+              alt="تشكيلة قهوة وحلويات طازجة في المقهى" loading="lazy" /><span class="menu-tag">يُخبز يوميًا</span>
+          </div>
+          <div class="menu-card-copy">
+            <div>
+              <h3>كيكة العسل</h3>
+              <p>طبقات هشة بالعسل والقشطة</p>
+            </div><strong>٢٬٠٠٠ <small>ر.ي</small></strong>
+          </div>
+        </article>
+        <article class="menu-card" data-category="sweet">
+          <div class="menu-card-image image-alt3"><img src="assets/img/Screenshot_20261214-213625.Manus (1).png"
+              alt="جلسة مقهى دافئة بجانب المخبوزات" loading="lazy" /><span class="menu-tag">من وصفاتنا</span></div>
+          <div class="menu-card-copy">
+            <div>
+              <h3>معمول التمر</h3>
+              <p>عجينة سمن بلدي وحشوة تمر</p>
+            </div><strong>١٬٠٠٠ <small>ر.ي</small></strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- تعريف بالمقهى وتجربة المكان -->
+    <section class="story-section" id="story">
+      <div class="story-inner section-wrap">
+        <div class="story-photo"><img src="assets/img/Screenshot_20261214-213625.Manus (1).png" alt="قهوة وحلوى على طاولة مقهى سَنا"
+            loading="lazy" />
+          <div class="photo-caption"><span>من يومنا إلى يومكم</span><strong>صنعاء، اليمن</strong></div>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> الحكاية تبدأ من هنا</p>
+          <h2>أكثر من قهوة،<br /><em>مكانٌ للّقاء.</em></h2>
+          <p>استلهمنا سَنا من دفء مجالس صنعاء ورائحة البنّ حين يُحمّص. نختار حبوبنا بعناية، ونقدّمها كما نحب أن
+            نتشاركها: بسخاء، وبساطة، ووقتٍ جميل.</p><a class="button button-outline" href="#contact">زورونا في صنعاء
+            <span aria-hidden="true">↙</span></a>
+          <div class="story-note"><span aria-hidden="true">❋</span>
+            <p>كل فنجان حكاية صغيرة<br /><strong>تستحق أن تُروى.</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- تجارب وخدمات المقهى -->
+    <section class="experience-section section-wrap">
+      <div class="section-heading compact-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> نكهة المكان</p>
+          <h2>على ذوق <em>كل يوم.</em></h2>
+        </div>
+        <p>قهوة صباحية، جلسة هادئة، أو حلوى تشاركها مع من تحب.</p>
+      </div>
+      <div class="experience-grid">
+        <article><span class="experience-icon" aria-hidden="true">☕</span>
+          <div>
+            <h3>قهوة تحكي أصلها</h3>
+            <p>بنّ يمني، قهوة عربية، وخيارات مختصة تُحضّر أمامك.</p>
+          </div><span class="experience-no">01</span>
+        </article>
+        <article><span class="experience-icon" aria-hidden="true">✿</span>
+          <div>
+            <h3>حلى لكل مزاج</h3>
+            <p>حلويات شرقية وغربية طازجة، من المعمول إلى الكيك.</p>
+          </div><span class="experience-no">02</span>
+        </article>
+        <article><span class="experience-icon" aria-hidden="true">⌂</span>
+          <div>
+            <h3>جلسة تشبه البيت</h3>
+            <p>مساحة مريحة للقاء الأصدقاء أو لحظة هدوء تخصّك.</p>
+          </div><span class="experience-no">03</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- آراء زوار المقهى -->
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-inner section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> قالوا عن سَنا</p>
+            <h2>أحلى ما فينا، <em>أنتم.</em></h2>
+          </div>
+          <div class="review-score"><strong>٤٫٩</strong><span>★★★★★</span><small>من تجارب زوّارنا</small></div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="٥ من ٥ نجوم">★★★★★</div>
+            <blockquote>«قهوة القشر عندهم رجّعت لي طعم البيت. المكان هادئ والناس أطيب من القهوة!»</blockquote>
+            <div class="review-person"><span>ن</span>
+              <p><strong>نورة الحُميري</strong><small>من زوّار سَنا</small></p>
+            </div>
+          </article>
+          <article class="review-card featured-review">
+            <div class="review-stars" aria-label="٥ من ٥ نجوم">★★★★★</div>
+            <blockquote>«جلسة جميلة وحلى العسل لا يُفوّت. صار سَنا موعدنا الأسبوعي مع الأصدقاء.»</blockquote>
+            <div class="review-person"><span>م</span>
+              <p><strong>محمد العريقي</strong><small>من زوّار سَنا</small></p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="٥ من ٥ نجوم">★★★★★</div>
+            <blockquote>«تفاصيل المكان تشرح القلب، والقهوة العربية بالهيل مضبوطة على الأصول.»</blockquote>
+            <div class="review-person"><span>ر</span>
+              <p><strong>ريم الشامي</strong><small>من زوّار سَنا</small></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الأسئلة الشائعة: تتحكم بها JavaScript -->
+    <section class="faq-section section-wrap">
+      <div class="faq-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> قبل زيارتكم</p>
+        <h2>أسئلةٌ<br /><em>على البال.</em></h2>
+        <p>لأي استفسار آخر، يسعدنا أن نسمع منكم.</p><a class="text-link" href="#contact">تواصلوا معنا <span
+            aria-hidden="true">←</span></a>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>أين يقع مقهى سَنا؟<span aria-hidden="true">+</span></summary>
+          <p>نستقبلكم في صنعاء، اليمن. راسلونا أو اتصلوا بنا لمعرفة الموقع الدقيق وطريقة الوصول.</p>
+        </details>
+        <details class="faq-item">
+          <summary>ما أوقات العمل؟<span aria-hidden="true">+</span></summary>
+          <p>نفتح أبوابنا يوميًا من الساعة ٨ صباحًا حتى ١١ مساءً.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل تتوفر خيارات للقهوة اليمنية؟<span aria-hidden="true">+</span></summary>
+          <p>نعم، نقدّم القهوة اليمنية بالقشر والقهوة العربية، إلى جانب تشكيلة من القهوة المختصة.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل لديكم حلويات غير شرقية؟<span aria-hidden="true">+</span></summary>
+          <p>لدينا خيارات شرقية وغربية تتغير بحسب ما يُخبز طازجًا كل يوم — اسألونا عن قائمة اليوم.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- دعوة التواصل ومعلومات الزيارة -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner section-wrap">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> ننتظركم</p>
+          <h2>فنجانكم<br /><em>جاهز.</em></h2>
+          <p>مرّوا علينا في صنعاء — مكانكم دائمًا بين أهلكم.</p>
+        </div>
+        <div class="contact-details"><a href="tel:+967000000000" class="contact-link"><span
+              aria-hidden="true">☎</span><span><small>اتصلوا بنا</small><strong dir="ltr">+967 00 000
+                0000</strong></span></a>
+          <div class="contact-link"><span aria-hidden="true">◷</span><span><small>ساعات العمل</small><strong>يوميًا · ٨
+                ص — ١١ م</strong></span></div><a href="https://maps.google.com/?q=Sanaa+Yemen" target="_blank"
+            rel="noreferrer" class="contact-link"><span
+              aria-hidden="true">⌖</span><span><small>موقعنا</small><strong>صنعاء، اليمن · اعرض
+                الخريطة</strong></span></a>
+        </div><a class="button button-cream" href="https://wa.me/967000000000" target="_blank" rel="noreferrer">راسلونا
+          على واتساب <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- تذييل الصفحة والروابط الثانوية -->
+  <footer class="site-footer">
+    <div class="footer-inner section-wrap"><a class="brand footer-brand" href="#home"><span class="brand-mark"
+          aria-hidden="true"><span>س</span></span><span class="brand-copy"><strong>سَنا</strong><small>مقهى
+            وحكاية</small></span></a>
+      <p>قهوة من أرض البنّ، بضيافة من القلب.</p>
+      <div class="footer-links"><a href="#menu">القائمة</a><a href="#story">حكايتنا</a><a href="#contact">تواصل معنا</a>
+      </div><small class="copyright">© <span id="currentYear"></span> مقهى سَنا · صنعاء</small>
+    </div>
+  </footer>
+
+  <!-- ملف JavaScript الخارجي يتولى التنقل والتصفية والتفاعلات -->
+  <script src="assets/js/script.js" defer></script>
+</body>
+
+</html>
