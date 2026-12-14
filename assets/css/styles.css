@@ -344,7 +344,8 @@ h2 em {
 }
 
 .hero-image-frame { 
-    width:min(100%,438px); 
+    width:min(100%,438px);
+    width: 460px; 
     height:460px; 
     overflow:hidden; 
     position:relative; 
@@ -362,7 +363,9 @@ h2 em {
 }
 
 .hero-image-frame img { 
-    filter:saturate(.82); 
+    filter:saturate(.82);
+    object-fit: fill;
+    /* height: 400px; */
 }
 
 .hero-seal { 
