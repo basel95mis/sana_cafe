@@ -368,7 +368,7 @@ h2 em {
 .hero-image-frame img { 
     filter:saturate(.82);
     object-fit: fill;
-    /* height: 400px; */
+    height: 460px;
 }
 
 .hero-seal { 
@@ -564,14 +564,20 @@ h2 em {
 
 .image-alt img { 
     object-position:58% 44%; 
+    object-fit: fill;
+    height: 225px;
 }
 
 .image-alt2 img { 
     object-position:center; 
+    object-fit: fill;
+    height: 225px;
 }
 
 .image-alt3 img { 
     object-position:60% 50%; 
+    object-fit: fill;
+    height: 225px;
 }
 
 .menu-tag { 
