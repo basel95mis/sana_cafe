@@ -562,6 +562,12 @@ h2 em {
     transform:scale(1.04); 
 }
 
+.image-alt0 img { 
+    object-position:58% 44%; 
+    object-fit: fill;
+    height: 280px;
+}
+
 .image-alt img { 
     object-position:58% 44%; 
     object-fit: fill;
